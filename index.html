@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Coding 1 Day</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        main {
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #output {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #e0f7fa;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Belajar Coding 1 Day</h1>
+        <p>Mulai belajar HTML, CSS, dan JavaScript dengan cepat!</p>
+    </header>
+
+    <main>
+        <h2>Contoh Interaktif JavaScript</h2>
+        <p>Ketik nama kamu di bawah dan klik tombol:</p>
+        <input type="text" id="nameInput" placeholder="Masukkan nama kamu">
+        <button onclick="sayHello()">Sapa Saya!</button>
+
+        <div id="output"></div>
+
+        <h2>Contoh HTML dan CSS</h2>
+        <p>Kamu bisa menambahkan <span style="color: red;">HTML</span> dan <span style="color: blue;">CSS</span> untuk membuat halaman lebih menarik!</p>
+    </main>
+
+    <script>
+        function sayHello() {
+            const name = document.getElementById('nameInput').value;
+            const output = document.getElementById('output');
+            if(name.trim() === '') {
+                output.textContent = 'Tolong masukkan nama kamu dulu!';
+            } else {
+                output.textContent = `Halo, ${name}! Selamat belajar coding hari ini! 🎉`;
+            }
+        }
+    </script>
+
+</body>
+</html>
